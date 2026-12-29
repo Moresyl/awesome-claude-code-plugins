@@ -228,6 +228,7 @@
 
 
 ### MCP 服务器
+- [AstraDesk](https://github.com/Moresyl/AstraDesk) — 在独立的 Windows 子会话中提供本地 stdio MCP 服务。Claude Code 可通过只读连接检查前台窗口和原生控件的可用状态。
 - [WhichModel](https://github.com/Which-Model/whichmodel-mcp) — 面向 Claude Code 的 AI 模型定价与推荐 MCP 服务器，帮助为每项任务选择最合适、性价比最高的模型。数据经交叉验证，每 4 小时更新一次。MCP 端点：`https://whichmodel.dev/mcp`
 
 ## 插件市场
